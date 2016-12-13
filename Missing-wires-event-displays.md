@@ -1,5 +1,3 @@
-### List of events
-
 `/pnfs/uboone/scratch/users/srsoleti/MuCS_cry_upstream/v05_08_00/mcreco2/MuCSCryMCGen/15053759_66`
 
 **Event 909**
